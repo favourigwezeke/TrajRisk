@@ -8,6 +8,8 @@
 
 **Mapping hepatocyte states and candidate transitions across liver injury and recovery.**
 
+[Read the bioRxiv preprint](https://doi.org/10.64898/2026.12.08.772281)
+
 ## Overview
 
 TrajRisk learns directed, treatment-aware transition graphs and integrates expression-derived features through a multiscale graph neural network. It was built for single-cell studies of acetaminophen-induced liver injury and recovery.
@@ -84,7 +86,9 @@ For preprocessing and training from source datasets, follow the [analysis workfl
 
 ## Citation
 
-Cite the accompanying manuscript and record the code release or commit used. Citation metadata is in [CITATION.cff](CITATION.cff).
+Igwezeke, F. O., & Onyeto, C. A. (2026). *Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics*. bioRxiv (preprint). https://doi.org/10.64898/2026.12.08.772281
+
+If you use TrajRisk, please cite the preprint and record the code release or commit you used. Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
 
 ## License
 
