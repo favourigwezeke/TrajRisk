@@ -11,7 +11,8 @@ repository-code: "https://github.com/favourigwezeke/TrajRisk"
 license: MIT
 preferred-citation:
   type: article
-  title: "Trajectory-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics"
+  title: "Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics"
+  doi: "10.64898/2026.12.08.772281"
   authors:
     - family-names: Igwezeke
       given-names: Favour O.
